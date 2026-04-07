@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    <title>Workshop</title>
+    <style>
+      body{
+      margin: 0;
+      overflow: hidden;   
+     }
+    </style>
+  </head>
+  <body>
+    <div id="shop" >
+    <div class="shop1">
+    <img style="margin-left: 15%;" src="images/mainpic.png" width="300px" height="250px" alt="">
+    <h6 style="margin-top: -1%;" class="title">Build Your First <span>Professional Portfolio</span></h6>
+    <p style="margin-left: 10%; font-size: large;">Master the skills to design, build, and deploy a personal portfolio that lands your dream job.</p>
+    <img style="margin-left: 10%;" src="./images/live.png" width="20px" height="20px" alt="">
+    <h6 style="margin-left: 14%; margin-top: -2.5%;">Live Online Workshop</h6>
+    <img style="margin-left: 9.5%; " src="./images/prize.png" width="25px" height="25px" alt="">
+    <h6 style="margin-left: 13%; margin-top: -2.5%;">Includes verified Certificate of Participation</h6><hr>
+    <div class="below">
+    <h5 style="margin-left: 12%; margin-top: -1%;">What You'll Learn</h5>
+    <p>1.Create a compelling portfolio that stands out</p>
+    <p>2.Showcase your best projects effectively</p>
+    <p>3.Write impactful project descriptions</p>
+    <p>4.Optimize for recruiters and hiring managers</p>
+    <p>5.Personal branding strategies for developers</p>
+    </div>
+
+    </div>
+
+    <div class="shop2">
+     <form class="form" action="mail:jccadsoftsol@gmail.com" method="POST" enctype="text/plain">
+    <h1>Registration Details</h1>
+    <h5 style="color: rgb(114, 111, 111); margin-top: 1%;">Fill in your details to register for the workshop.</h5><br>
+    <h3>Personal Information</h3>
+    <label for="name">Full Name</label><br>
+    <input type="text" pattern="[A-Za-z ]+" placeholder="Enter your name" required><br>
+    <label for="email">Email Address</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+    <label for="phone">Phone Number</label><br>
+    <input type="tel" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required><br>
+    <label for="status">Current Status</label><br>
+    <select id="status" class="input-box" required>
+    <option value=""></option>
+    <option>Student</option>
+    <option>Fresher</option>
+    <option>Working Professional</option>
+    <option>Job Seeker</option>
+    <option>Other</option>>
+    </select><hr>
+    <h4 style="margin-top:2%; margin-left: 1%;">EDUCATION</h4>
+    <label for="status">Education Level</label><br>
+    <select id="status" class="input-box" required>
+    <option value=""></option>
+    <option>12th Pass</option>
+    <option>Undergraduate (UG)</option>
+    <option>Postgraduate (PG)</option>
+    <option>Diploma</option>
+    <option>Other</option>>
+    </select><br>
+    <label class="form-label">College Name</label>
+    <input type="text" class="form-control" placeholder="Enter your college name" required><br>
+    <label>Year of Passout</label><br>
+    <input style="padding: 2%;width: 25%;" type="number" min="2000" max="2030" placeholder="Enter year"><br>
+    <button type="submit" class="btn-register" onclick="confirmRegister()" action="mail:jccadsoftsol@gmail.com">Register Now</button>
+     </form>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </body>
+</html>
